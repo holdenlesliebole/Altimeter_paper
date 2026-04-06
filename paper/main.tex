@@ -1,0 +1,102 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{siunitx}
+\usepackage[round]{natbib}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+
+\title{Wave-driven bed level change across the inner shelf: Observations
+from co-located acoustic altimeters, echosounders, and velocity profilers}
+
+\author{Holden Leslie-Bole \and [co-authors]}
+
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+% TODO: Write after results are complete.
+% Key points:
+% - 2+ years of continuous bed level at 3 sites, 4 cross-shore depths
+% - Co-located PUV wave measurements enable direct transport threshold estimation
+% - Seasonal morphological cycle quantified at depth
+% - Storm events drive cm-scale accretion at 5m, measurable at 10m, negligible at 15m
+\end{abstract}
+
+\section{Introduction}
+
+% Outline:
+% - Nearshore morphological change is driven by wave forcing
+% - Measurements of bed level change at depth are rare and typically short-duration
+% - Previous work: Duck94/SandyDuck altimeter arrays (Gallagher, Elgar, Guza),
+%   but limited to single deployments of months
+% - Gap: no long-term (multi-year), multi-depth bed level records paired with
+%   co-located wave measurements
+% - This study: 2+ years of acoustic altimeter/echosounder data at 3 sites,
+%   paired with PUV wave measurements, validated against beach surveys
+% - Science questions: thresholds, transport rates, seasonal cycles, storm response
+
+\section{Study Sites and Instrumentation}
+
+% TODO: Adapt from methods_bed_level.tex
+% Add: wave climate context, sediment characteristics, site geomorphology
+% Include: site map figure
+
+\section{Methods}
+
+\input{methods_body}
+
+\section{Results}
+
+\subsection{Bed level time series}
+% SIO 2-year record, TP cross-shore transect, Solana
+% Survey validation
+
+\subsection{Wave forcing and bed level response}
+% dz/dt vs wave parameters
+% Threshold identification
+
+\subsection{Storm events}
+% Dec 28, 2023 case study
+% Cross-shore redistribution
+
+\subsection{Seasonal morphological cycle}
+% SIO seasonal amplitude and phase
+% Depth dependence at TP
+
+\section{Discussion}
+
+% Key discussion points:
+% - Comparison with Duck94/SandyDuck threshold values
+% - Depth dependence of morphological response
+% - Implications for cross-shore sediment transport modeling
+% - Role of bedforms in survey-instrument discrepancies
+% - Limitations: single cross-shore transect, no alongshore variability
+% - Future: seabed reconstruction interpolant
+
+\section{Conclusions}
+
+% TODO
+
+\section*{Acknowledgments}
+
+Brian Woodward and the Scripps Coastal Processes Group dive team for
+instrument deployments and field support. Beach survey data from the
+CPG monitoring program.
+
+\section*{Data Availability}
+
+Processing pipeline code: \url{https://github.com/holdenlesliebole/Altimeter_Pipeline} \\
+PUV pipeline code: \url{https://github.com/holdenlesliebole/Nortek_Vector_PUV_Pipeline}
+
+\bibliographystyle{agu}
+\bibliography{refs}
+
+\end{document}

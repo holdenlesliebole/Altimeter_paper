@@ -1,0 +1,23 @@
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+
+# Timestamped figure outputs (track latest symlinks only)
+figures/main/*_2*.png
+figures/main/*_2*.pdf
+figures/appendix/*_2*.png
+figures/appendix/*_2*.pdf
+
+# MATLAB
+*.asv
+*.m~
+
+# Mac
+.DS_Store
