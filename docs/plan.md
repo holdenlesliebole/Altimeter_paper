@@ -4,6 +4,9 @@
 
 "Wave-driven bed level change across the inner shelf: Observations from co-located acoustic altimeters, echosounders, and velocity profilers"
 
+Alternative framing (if this becomes the equilibrium model paper):
+"Why beach equilibrium models fail: Direct observations of depth-resolved bed level response to wave forcing"
+
 ## Motivation
 
 We have a unique dataset: 2+ years of continuous bed level measurements at multiple cross-shore locations (5-15m depth) paired with co-located PUV wave measurements. This enables direct observation of:
@@ -13,6 +16,37 @@ We have a unique dataset: 2+ years of continuous bed level measurements at multi
 - The relationship between wave energy flux and bed level change rate
 
 No previous study has had this combination of temporal resolution (burst-averaged, ~17 min), spatial coverage (4 cross-shore depths at Torrey Pines), deployment duration (2 years at SIO), and independent survey validation.
+
+### Connection to equilibrium beach models
+
+Classic beach change models (Dean 1991, Yates et al. 2009, Ludka et al. 2015) predict shoreline or beach width change using an equilibrium concept: the beach evolves toward a wave-determined equilibrium state, with the rate of change proportional to the disequilibrium (deviation from equilibrium). These models:
+
+- **Assume a single "beach state" variable** (shoreline position or beach width) that responds to bulk wave parameters (Hs, Tp, or the Dean Omega parameter Hs/wsT)
+- **Do not resolve the cross-shore profile** — they treat the beach as a 1D system
+- **Parameterize sediment transport** rather than measuring it directly
+- **Use subaerial beach width** as the response variable, not the subaqueous profile where the sand actually moves
+
+Our data can directly test these assumptions:
+
+1. **Is the response really equilibrium-like?** If dz/dt = f(z - z_eq), the bed level should relax exponentially toward an equilibrium after perturbation. We can test this by examining post-storm recovery at each depth.
+
+2. **Does a single wave parameter (Hs or Omega) predict dz/dt?** Or do you need the full velocity spectrum (skewness, asymmetry, orbital velocity) that only PUV provides? If the full spectrum matters, equilibrium models that use only Hs are fundamentally underspecified.
+
+3. **Is the response depth-independent?** Equilibrium models implicitly assume the entire profile responds as a unit. Our multi-depth Torrey Pines data can test whether 5m, 10m, and 15m respond with the same timescale and sensitivity, or whether there's a depth-dependent lag/amplitude structure.
+
+4. **What actually controls the cross-shore sand exchange?** Storms erode the upper beach and deposit sand at depth (we observed +700mm at 5m during Dec 28, 2023). Equilibrium models predict this as a single "erosive" event. In reality, it's a depth-dependent redistribution with accretion at depth and erosion above sea level — the cross-shore sediment budget sums to approximately zero.
+
+This paper could provide the first direct, in-situ evidence for why equilibrium models fail (or where they succeed) by comparing the measured depth-resolved response against the predictions of Dean/Yates/Ludka models forced with the same wave data.
+
+### Connection to PUV/MOP paper
+
+The PUV paper (in progress) establishes the wave measurement methodology and validates PUV-derived wave parameters against the MOP spectral wave model. Key findings relevant here:
+- PUV provides accurate Hs, Tp, direction, and bed orbital velocity at instrument depth
+- MOP systematically broadens spectral peaks during propagation (~5-10% Hs bias)
+- SIO Pier has canyon-focused wave amplification (29-36%) not captured by MOP
+- Velocity moment statistics (skewness, asymmetry) from PUV are the physically relevant forcing for sediment transport — these are not available from MOP
+
+The altimeter paper uses the validated PUV wave products as the forcing variable, and the altimeter/echosounder bed level as the response. Together, the two papers tell a complete story: paper 1 establishes the wave observations, paper 2 uses them to understand morphological response.
 
 ## Key Scientific Questions
 
@@ -95,10 +129,23 @@ No previous study has had this combination of temporal resolution (burst-average
 
 ## Key References
 
-- Gallagher, Elgar, Guza (1998) — Duck94 altimeter observations of bar migration
+### Instrumentation & QC
 - Goring & Nikora (2002) — phase-space threshold despiking
-- Soulsby (1997) — sediment transport thresholds
+- Gallagher, Elgar, Guza (1998) — Duck94 altimeter observations of bar migration
+
+### Sediment transport physics
+- Soulsby (1997) — sediment transport thresholds, Shields parameter
 - Hoefel & Elgar (2003) — wave velocity moments and bar migration
-- Ruessink et al. (2007) — cross-shore profile modeling
 - van der Werf et al. (2009) — sand transport over ripples
-- Dean (1973) — equilibrium beach profiles and Omega parameter
+- Hurther et al. (2011) — ACVP for combined velocity + concentration profiling
+
+### Beach equilibrium models (targets for critique)
+- Dean (1973, 1991) — equilibrium beach profiles and Omega parameter
+- Yates et al. (2009) — equilibrium shoreline model calibrated at Torrey Pines
+- Ludka et al. (2015, 2019) — long-term beach equilibrium at Torrey Pines with nourishment
+- Davidson et al. (2013) — ShoreFor equilibrium model
+
+### Cross-shore morphology
+- Ruessink et al. (2007) — cross-shore sandbar modeling
+- Plant et al. (1999) — sandbar variability, Duck94
+- Thornton et al. (1996) — Duck94 morphology observations
